@@ -1,0 +1,42 @@
+:root {
+  /* Light-blue palette — clean & airy */
+  --bg:        #eef5fc;   /* page background */
+  --surface:   #ffffff;   /* card surface */
+  --surface-2: #e4eef9;   /* hover / nested */
+  --border:    #d3e0f0;
+  --border-strong: #b6c7dd;
+
+  --ink:       #1c2a3d;   /* primary text */
+  --ink-soft:  #3a4a63;   /* secondary text */
+  --muted:     #6a7b93;   /* meta / labels */
+
+  --accent:    #4a7bb0;   /* light-blue accent */
+  --accent-2:  #719cc6;
+  --accent-soft:#dfeaf7;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(31,42,55,.04);
+  --shadow:    0 6px 24px rgba(31,42,55,.06);
+
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+img { max-width: 100%; display: block; }
